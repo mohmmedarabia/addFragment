@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "242961690925",
+    "project_id": "addfragment-eaa60",
+    "storage_bucket": "addfragment-eaa60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242961690925:android:bc672fc21b483576cfe3a4",
+        "android_client_info": {
+          "package_name": "com.example.addfragment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj2xPlQ2TdxsCBLfhP3F1ApSjqYhNNN3w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

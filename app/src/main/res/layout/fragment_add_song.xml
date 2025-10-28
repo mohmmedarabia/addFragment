@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".add_songFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <EditText
+            android:id="@+id/etSongName"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="55dp"
+            android:ems="10"
+            android:hint="song Title"
+            android:inputType="text"
+            app:layout_constraintEnd_toEndOf="@+id/etPublisher"
+            app:layout_constraintStart_toStartOf="@+id/etPublisher"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/etAuthor"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="39dp"
+            android:ems="10"
+            android:hint="author"
+            android:inputType="text"
+            app:layout_constraintStart_toStartOf="@+id/etSongName"
+            app:layout_constraintTop_toBottomOf="@+id/etSongName" />
+
+        <EditText
+            android:id="@+id/etPublisher"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="73dp"
+            android:layout_marginTop="56dp"
+            android:ems="10"
+            android:hint="publisher"
+            android:inputType="text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etAuthor" />
+
+        <EditText
+            android:id="@+id/etPublishDate"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="36dp"
+            android:ems="10"
+            android:hint="publish date"
+            android:inputType="text"
+            app:layout_constraintStart_toStartOf="@+id/etPublisher"
+            app:layout_constraintTop_toBottomOf="@+id/etPublisher" />
+
+        <Button
+            android:id="@+id/btnAddSong"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="94dp"
+            android:layout_marginEnd="27dp"
+            android:text="AddSong"
+            app:layout_constraintEnd_toEndOf="@+id/etPublishDate"
+            app:layout_constraintTop_toBottomOf="@+id/etPublishDate" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>
+
